@@ -54,7 +54,7 @@ criterion = nn.CrossEntropyLoss()
 optimizer = optim.Adam(teacher_model.parameters(), lr=0.001)
 
 # 训练5个轮次
-for epoch in range(10):
+for epoch in range(5):
     for data in labeled_loader:
         inputs, labels = data[0].to(device), data[1].to(device)
         optimizer.zero_grad()
@@ -129,7 +129,7 @@ student_model = SimpleCNN()
 student_model.to(device)
 optimizer_student = optim.Adam(student_model.parameters(), lr=0.001)
 # 同样训练5个轮次
-for epoch in range(10):
+for epoch in range(20):
     for data in combined_loader:
         inputs, labels = data[0].to(device), data[1].to(device)
         optimizer_student.zero_grad()

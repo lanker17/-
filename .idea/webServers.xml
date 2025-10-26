@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="231be5f7-b6c7-4eea-8db4-cc332e241969" name="端到端" url="http://localhost">
+        <fileTransfer mountedRoot="E:\Code\Git" accessType="MOUNT" port="0" />
+      </webServer>
+    </option>
+  </component>
+</project>
